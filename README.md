@@ -25,7 +25,7 @@
 
 ## 📜 许可协议
 
-本项目基于纯粹的源码开放与自由共享精神公布。允许任何人进行非商业、非牟利的使用、下载、传播、分发、修改及二次创作；严禁用于任何商业用途或谋取利益。详见 [LICENSE](./LICENSE)。
+本项目采用 [MIT License](./LICENSE) 开源，版权所有 © 2026 athreeman。任何人都可以自由地使用、复制、修改、合并、发布、分发、再许可和/或销售本项目的副本，包括用于商业用途；只需在软件的所有副本或重要部分中保留版权声明与许可声明。本项目按“原样”提供，不附带任何形式的明示或默示担保。
 
 ---
 
@@ -54,7 +54,7 @@ This project is published based on the pure spirit of source availability and fr
 
 ## 📜 License
 
-This project is published based on the pure spirit of source availability and free sharing. Any non-commercial, non-profit use, download, distribution, sharing, modification, and derivative creation is permitted; any commercial use or profit-making is strictly prohibited. See [LICENSE](./LICENSE).
+This project is licensed under the [MIT License](./LICENSE). Copyright © 2026 athreeman. Anyone is free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, including for commercial purposes, provided that the copyright notice and this permission notice are included in all copies or substantial portions of the Software. The Software is provided "as is", without warranty of any kind, express or implied.
 
 ---
-*Last Updated: 2026-09*
+*Last Updated: 2026-12*
